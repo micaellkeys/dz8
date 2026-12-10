@@ -1,0 +1,3 @@
+# Allow sharing crawlers; search indexing is disabled by the HTML noindex meta tag.
+User-agent: *
+Disallow:
