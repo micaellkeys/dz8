@@ -24,7 +24,3 @@ O noindex foi mantido. robots.txt permite leitura para que os robôs de comparti
 
 Documentação: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
 Open Graph: https://ogp.me/
-
-## Atualização de fotos — 10/12/2026
-
-A página usa quatro imagens das prévias públicas do Instagram da DZ8, a pedido do usuário. Fontes em assets/instagram/provenance.json. As imagens são de 360 × 640 px; podem ser substituídas pelos originais fornecidos pela empresa. Nenhuma foto foi associada a um nome sem confirmação. Os nomes da equipe levam aos destaques públicos do perfil. O HTML continua identificado como demonstração não oficial.
