@@ -1,0 +1,25 @@
+{
+  "profile": "https://www.instagram.com/dz8_barbearia/",
+  "collected": "2026-12-10",
+  "method": "Images displayed as public reel previews in Instagram profile grid, downloaded unchanged. No login-only post media was accessed.",
+  "requested_by": "User explicitly requested images from the business Instagram for the demonstration.",
+  "images": [
+    {
+      "file": "por-dentro-dz8.jpg",
+      "post": "https://www.instagram.com/dz8_barbearia/reel/DYAwLFXoLWh/"
+    },
+    {
+      "file": "corte-degrade.jpg",
+      "post": "https://www.instagram.com/dz8_barbearia/reel/DcMx0pFIlp2/"
+    },
+    {
+      "file": "atendimento-dz8.jpg",
+      "post": "https://www.instagram.com/dz8_barbearia/reel/Dgr9EZBRvJY/"
+    },
+    {
+      "file": "corte-textura.jpg",
+      "post": "https://www.instagram.com/dz8_barbearia/reel/Dgh03yxoGQc/"
+    }
+  ],
+  "notes": "No names were assigned to faces. Highlight names and URLs copied from public profile. Validate official reuse with business owner."
+}
