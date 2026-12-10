@@ -1,16 +1,20 @@
 {
-  "craft.webp": {
-    "tool": "OpenAI built-in image generation",
-    "date": "2026-12-10",
-    "disclosure": "Fictional staged scene, not DZ8 employees, customers or premises. Disclosed visibly on page.",
-    "prompt": "Create a premium BLACK AND WHITE analog editorial photograph for a contemporary independent Brazilian barbershop website campaign. Portrait 4:5 composition. Authentic close-up moment of an adult Brazilian man with short dark curly hair receiving a precision haircut, eyes lowered in a relaxed natural pose, wearing a plain black barber cape; a professional barber's tattooed forearm and hand gently holding a comb above his head, other hand using hair clippers on the side. Anatomically correct hands and tools, documentary realism. Crop from upper chest to above the barber's hands, entire client's face and haircut visible, face centered horizontally, plenty of breathing room at left and right for responsive cropping. Side light through a large window, sculptural midtones, rich dark shadows and luminous skin highlights. Background a softly blurred real-feeling barbershop wall, understated. Grain from fine 35mm film, fashion magazine art direction, intimate craft, not an advertising stock smile. No text, logos, watermarks, frames or graphic overlays. This image represents a fictional staged scene, not a real company, its employees or clients. Produce usable website photography."
+  "source": "https://booksy.com/pt-br/97550_barbearia-clube-do-corte_barbearias_1122534_palmas",
+  "accessed": "2026-12-10",
+  "usage": "Private local proposal; validate business content and image usage with owner before publishing.",
+  "images": {
+    "fachada.jpg": "https://d2zdpiztbgorvt.cloudfront.net/region1/br/97550/biz_photo/d77821391d084b5baf722145c2ae64-barbearia-clube-do-corte-biz-photo-adb535f17974407eb9349586299b4d-booksy.jpeg?size=640x0",
+    "balcao.jpg": "https://d2zdpiztbgorvt.cloudfront.net/region1/br/97550/biz_photo/3916f783cdfc465d93907c4f1223ea-barbearia-clube-do-corte-biz-photo-2674859497e34e46ad18bc858ca377-booksy.jpeg?size=640x0",
+    "cadeiras.jpg": "https://d2zdpiztbgorvt.cloudfront.net/region1/br/97550/biz_photo/99047e16eed3447bab725c6f73338c-barbearia-clube-do-corte-biz-photo-dcf047fad57e47828ca31e733e4b62-booksy.jpeg?size=640x0",
+    "sinuca.jpg": "https://d2zdpiztbgorvt.cloudfront.net/region1/br/97550/biz_photo/eba6d466497e4e9bb808c29cc0bf92-barbearia-clube-do-corte-biz-photo-cc72fcc016e545e0b8d6a47e8a4cdb-booksy.jpeg?size=640x0",
+    "corte-1.jpg": "https://d2zdpiztbgorvt.cloudfront.net/region1/br/97550/inspiration/ef6289e75aca423c888182ea3efe42-barbearia-clube-do-corte-inspiration-cc8a41d57c2e4cfcb48a3aec97794f-booksy.jpeg",
+    "corte-2.jpg": "https://d2zdpiztbgorvt.cloudfront.net/region1/br/97550/inspiration/3825a628024f43db86500b162b3fdf-barbearia-clube-do-corte-inspiration-0f1605c7a25247b997912ecb5e0667-booksy.jpeg",
+    "corte-3.jpg": "https://d2zdpiztbgorvt.cloudfront.net/region1/br/97550/inspiration/36759c5ecd0440df8ee198810345e9-barbearia-clube-do-corte-inspiration-2bf2d2e845c440da8b248f19bf1a67-booksy.jpeg",
+    "logo.jpg": "https://d2zdpiztbgorvt.cloudfront.net/region1/br/97550/logo/384928b9c89f44aea678b135f5e5be-barbearia-clube-do-corte-logo-755230db779a4447932c11d3c36ec8-booksy.jpeg?size=150x150",
+    "emanuel.jpg": "https://d2zdpiztbgorvt.cloudfront.net/region1/br/97550/resource_photos/b1432ebce7614b5a80a9f1097fe3ff58.jpeg",
+    "guilherme.jpg": "https://d2zdpiztbgorvt.cloudfront.net/region1/br/97550/resource_photos/0d90efc73fdd4d619f440bc324eac262.jpeg",
+    "nadson.jpg": "https://d2zdpiztbgorvt.cloudfront.net/region1/br/97550/resource_photos/3a78ba1f06ed4651a41dfe67520667-barbearia-clube-do-corte-nadson-rufino-0b5284fc2ad54ccd8a67f2870ba8b2-booksy.jpeg",
+    "arthur.jpg": "https://d2zdpiztbgorvt.cloudfront.net/region1/br/97550/resource_photos/860939f98e58490e836a12f69d25fb27.jpeg"
   },
-  "fonts": "Bricolage Grotesque and DM Sans from Google Fonts, licenses included alongside font files.",
-  "capa-whatsapp-v1.jpg": {
-    "purpose": "Open Graph sharing cover, matching the approved red, black and white landing",
-    "source": "Reference: generated fictional haircut scene craft.webp",
-    "date": "2026-12-10",
-    "prompt": "Wide 1.91:1 social sharing card. Left near-white with red DZ8 Barbearia wordmark and bold black Seu estilo / não vem / de fábrica.; bottom Palmas, TO. Right supplied black-and-white haircut photograph. Generous safe margins; disclosure Demonstração não oficial. No invented claims, QR code, URL, gradients or mockup.",
-    "tool": "OpenAI built-in image generation"
-  }
+  "notes": "Full-resolution cut photos verified in the public Booksy gallery on 2026-12-10; original versions retained without retouching. Palette and HTML/CSS layout are an independent proposal."
 }
