@@ -1,0 +1,16 @@
+{
+  "craft.webp": {
+    "tool": "OpenAI built-in image generation",
+    "date": "2026-12-10",
+    "disclosure": "Fictional staged scene, not DZ8 employees, customers or premises. Disclosed visibly on page.",
+    "prompt": "Create a premium BLACK AND WHITE analog editorial photograph for a contemporary independent Brazilian barbershop website campaign. Portrait 4:5 composition. Authentic close-up moment of an adult Brazilian man with short dark curly hair receiving a precision haircut, eyes lowered in a relaxed natural pose, wearing a plain black barber cape; a professional barber's tattooed forearm and hand gently holding a comb above his head, other hand using hair clippers on the side. Anatomically correct hands and tools, documentary realism. Crop from upper chest to above the barber's hands, entire client's face and haircut visible, face centered horizontally, plenty of breathing room at left and right for responsive cropping. Side light through a large window, sculptural midtones, rich dark shadows and luminous skin highlights. Background a softly blurred real-feeling barbershop wall, understated. Grain from fine 35mm film, fashion magazine art direction, intimate craft, not an advertising stock smile. No text, logos, watermarks, frames or graphic overlays. This image represents a fictional staged scene, not a real company, its employees or clients. Produce usable website photography."
+  },
+  "fonts": "Bricolage Grotesque and DM Sans from Google Fonts, licenses included alongside font files.",
+  "capa-whatsapp-v1.jpg": {
+    "purpose": "Open Graph sharing cover, matching the approved red, black and white landing",
+    "source": "Reference: generated fictional haircut scene craft.webp",
+    "date": "2026-12-10",
+    "prompt": "Wide 1.91:1 social sharing card. Left near-white with red DZ8 Barbearia wordmark and bold black Seu estilo / não vem / de fábrica.; bottom Palmas, TO. Right supplied black-and-white haircut photograph. Generous safe margins; disclosure Demonstração não oficial. No invented claims, QR code, URL, gradients or mockup.",
+    "tool": "OpenAI built-in image generation"
+  }
+}
